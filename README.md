@@ -1,6 +1,6 @@
 # Interested in doing a master program in electrical engineering ?
 
-The University of Colorado Boulder offers courses on the platform Coursera part of a MSEE in electrical engineering.
+The University of Colorado Boulder offers courses on the platform Coursera part of a master of science in electrical and computer engineering.
 
 It is performance based. One does not need a previous diploma. One gets a certificate if successful.
 
