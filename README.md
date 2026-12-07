@@ -2,7 +2,7 @@
 
 The University of Colorado Boulder offers courses on the platform Coursera part of a master of science in electrical and computer engineering.
 
-It is performance based. One does not need a previous diploma. One gets a certificate if successful.
+It is performance based e.g. one does not need a previous diploma. One gets a certificate if successful.
 
 [This is a link to the course directory.](https://www.colorado.edu/ecee/academics/online-programs/ms-ece-coursera/curriculum/course-list)
 
