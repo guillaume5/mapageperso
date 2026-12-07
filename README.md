@@ -10,15 +10,15 @@ In case you need to learn or revise bachelor subjects in math and physics the MI
 Below some physics courses :
 
 * MIT
-- 8.01 Classical mechanics
-- 8.02 Electricity and magnetism
-- 8.03 Vibrations and Waves
-- 8.04 Quantum Physics I
-- 8.05 Quantum Physics II
-- 8.06 Quantum Physics III
+    - 8.01 Classical mechanics
+    - 8.02 Electricity and magnetism
+    - 8.03 Vibrations and Waves
+    - 8.04 Quantum Physics I
+    - 8.05 Quantum Physics II
+    - 8.06 Quantum Physics III
  
 * EPFL
-- Mécanique classique ()
+    - Mécanique classique ()
 
 
 
