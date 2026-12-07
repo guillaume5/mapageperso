@@ -1,4 +1,4 @@
-# Interested in doing a master program in electrical engineering ?
+# Interested in doing a master program in computer and electrical engineering ?
 
 The University of Colorado Boulder offers courses on the platform Coursera part of a master of science in electrical and computer engineering.
 
