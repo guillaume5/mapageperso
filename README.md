@@ -1,12 +1,23 @@
 # Interested in doing a master program in electrical engineering ?
 
-The University of Colorado offers courses on the platform Coursera part of a MSEE in electrical engineering.
+The University of Colorado Boulder offers courses on the platform Coursera part of a MSEE in electrical engineering.
 
-It is performance based. One does need a previous diploma. One get a certificate if successful.
+It is performance based. One does not need a previous diploma. One get a certificate if successful.
 
 [This is a link to the course directory](https://www.colorado.edu/ecee/academics/online-programs/ms-ece-coursera/curriculum/course-list)
 
 In case you need to learn or revise bachelor subjects in math and physics the MIT, EPFL, Rice offer such MOOC courses.
 
-- 8.01
-- 8.02
+MIT
+- 8.01 Classical mechanics
+- 8.02 Electricity and magnetism
+- 8.03 Vibrations and Waves
+- 8.04 Quantum Physics I
+- 8.05 Quantum Physics II
+- 8.06 Quantum Physics III
+  
+EPFL
+- 
+
+
+
